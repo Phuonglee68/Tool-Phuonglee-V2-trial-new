@@ -1,0 +1,7 @@
+{
+  "name": "Tool Full Chức Năng - Phuonglee",
+  "description": "A futuristic, neon-styled AI advertising image generator.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
